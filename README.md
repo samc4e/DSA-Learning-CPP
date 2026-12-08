@@ -85,6 +85,7 @@
 | [1288-remove-covered-intervals](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/1288-remove-covered-intervals) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2256-minimum-average-difference](https://github.com/samc4e/DSA-Learning-CPP/tree/master/2256-minimum-average-difference) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/sameerchore/DSA-Learning-CPP/tree/main/C++/Easy/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/sameerchore/DSA-Learning-CPP/tree/main/C++/Easy/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3364-minimum-positive-sum-subarray) |
@@ -185,6 +186,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/0238-product-of-array-except-self) |
+| [2256-minimum-average-difference](https://github.com/samc4e/DSA-Learning-CPP/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3364-minimum-positive-sum-subarray) |
 ## Greedy
 |  |
