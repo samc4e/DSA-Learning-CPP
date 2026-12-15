@@ -77,6 +77,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/0001-two-sum) |
+| [0031-next-permutation](https://github.com/samc4e/DSA-Learning-CPP/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/sameerchore/DSA-Learning-CPP/tree/main/C++/Medium/0053-maximum-subarray/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/0283-move-zeroes) |
@@ -96,6 +97,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/samc4e/DSA-Learning-CPP/tree/master/0031-next-permutation) |
 | [0283-move-zeroes](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/0283-move-zeroes) |
 ## String
 |  |
