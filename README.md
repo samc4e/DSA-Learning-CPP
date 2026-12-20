@@ -84,6 +84,7 @@
 | [0414-third-maximum-number](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 | [1288-remove-covered-intervals](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/1288-remove-covered-intervals) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/samc4e/DSA-Learning-CPP/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/samc4e/DSA-Learning-CPP/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -191,6 +192,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/0238-product-of-array-except-self) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/samc4e/DSA-Learning-CPP/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2256-minimum-average-difference](https://github.com/samc4e/DSA-Learning-CPP/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3364-minimum-positive-sum-subarray) |
 ## Greedy
@@ -214,5 +216,6 @@
 ## Sliding Window
 |  |
 | ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/samc4e/DSA-Learning-CPP/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [3364-minimum-positive-sum-subarray](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3364-minimum-positive-sum-subarray) |
 <!---LeetCode Topics End-->
