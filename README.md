@@ -111,6 +111,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/samc4e/DSA-Learning-CPP/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/samc4e/DSA-Learning-CPP/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/sameerchore/DSA-Learning-CPP/tree/main/C++/Medium/3760-maximum-substrings-with-distinct-start/) | Medium |
 ## Sorting
 |  |
@@ -118,6 +119,7 @@
 | [0414-third-maximum-number](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 | [1288-remove-covered-intervals](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/1288-remove-covered-intervals) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sameerchore/DSA-Learning-CPP/tree/main/C++/Medium/3727-maximum-alternating-sum-of-squares/) | Medium |
 ## Math
 |  |
@@ -185,6 +187,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/samc4e/DSA-Learning-CPP/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/sameerchore/DSA-Learning-CPP/tree/main/C++/Medium/3760-maximum-substrings-with-distinct-start/) | Medium |
 ## Backtracking
 |  |
@@ -202,6 +205,7 @@
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sameerchore/DSA-Learning-CPP/tree/main/C++/Medium/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sameerchore/DSA-Learning-CPP/tree/main/C++/Medium/3727-maximum-alternating-sum-of-squares/) | Medium |
 ## Monotonic Stack
 |  |
@@ -221,4 +225,8 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/samc4e/DSA-Learning-CPP/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/samc4e/DSA-Learning-CPP/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [3364-minimum-positive-sum-subarray](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3364-minimum-positive-sum-subarray) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
