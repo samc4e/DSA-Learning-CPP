@@ -113,6 +113,7 @@
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/sameerchore/DSA-Learning-CPP/tree/main/C++/Medium/3760-maximum-substrings-with-distinct-start/) | Medium |
+| [3894-traffic-signal-color](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -134,6 +135,7 @@
 | [3232-find-if-digit-game-can-be-won](https://github.com/sameerchore/DSA-Learning-CPP/tree/main/C++/Easy/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3360-stone-removal-game](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3360-stone-removal-game) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
+| [3894-traffic-signal-color](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -166,6 +168,7 @@
 | [2180-count-integers-with-even-digit-sum](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/2180-count-integers-with-even-digit-sum) |
 | [3360-stone-removal-game](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3360-stone-removal-game) |
 | [3701-compute-alternating-sum](https://github.com/sameerchore/DSA-Learning-CPP/tree/main/C++/Easy/3701-compute-alternating-sum/) | Easy |
+| [3894-traffic-signal-color](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/3925-concatenate-array-with-reverse) |
 ## Number Theory
 |  |
