@@ -155,6 +155,7 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/sameerchore/DSA-Learning-CPP/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/samc4e/DSA-Learning-CPP/tree/master/0278-first-bad-version) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -232,4 +233,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/samc4e/DSA-Learning-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/samc4e/DSA-Learning-CPP/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
